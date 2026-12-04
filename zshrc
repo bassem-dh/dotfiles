@@ -2,6 +2,10 @@
 # CORE MAC CLI CONFIG (Synced via ~/dotfiles)
 # ==============================================================================
 
+# --- Editor PATH ---
+# Enables running 'code .' from the terminal to open VS Code
+export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+
 # --- Tool Initializations ---
 eval "$(starship init zsh)"   # Cross-shell prompt (shows Git status, language versions, etc.)
 eval "$(zoxide init zsh)"     # Smart 'cd' that learns your most-used directories
@@ -17,10 +21,11 @@ alias cat="bat"                   # Replace 'cat' with syntax highlighting and l
 alias preview="fzf --preview 'bat --color=always --style=numbers --line-range=:500 {}'" # Fuzzy find with live file preview
 
 # Shell & Dotfiles Shortcuts
-alias zshrc="open -e ~/.zshrc"              # Open .zshrc in TextEdit
-alias brewfile="open -e ~/dotfiles/Brewfile" # Edit your core Homebrew package list
-alias secrets="open -e ~/.zshrc.local"      # Open private local secrets file (never synced to GitHub)
-alias reload="source ~/.zshrc"              # Refresh terminal config immediately after saving edits
+alias zshrc="code ~/.zshrc"                   # Open .zshrc in VS Code
+alias brewfile="code ~/dotfiles/Brewfile"     # Edit your core Homebrew package list
+alias secrets="code ~/.zshrc.local"           # Open private local secrets file (never synced to GitHub)
+alias brewup="brew bundle --file=~/dotfiles/Brewfile" # Install any new packages added to your Brewfile
+alias reload="source ~/.zshrc"                # Refresh terminal config immediately after saving edits
 alias dotpush="git -C ~/dotfiles add . && git -C ~/dotfiles commit -m 'Update dotfiles' && git -C ~/dotfiles push" # Sync changes to GitHub
 
 # Navigation & Safety Helpers

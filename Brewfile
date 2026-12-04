@@ -20,5 +20,6 @@ brew "bat"
 brew "ripgrep"
 brew "fd"
 
-# --- Fonts (Uncomment if you install a Nerd Font) ---
-# cask "font-jetbrains-mono-nerd-font"
+# --- Apps & Fonts ---
+cask "visual-studio-code"
+cask "font-jetbrains-mono-nerd-font"

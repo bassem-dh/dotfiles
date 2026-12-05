@@ -3,7 +3,7 @@
 # ==============================================================================
 
 # --- PATH Configuration ---
-# User-installed CLI binaries (e.g., uv, pipx, standalone tools)
+# User-installed CLI binaries (e.g., claude code cli, uv, pipx, standalone tools)
 export PATH="$HOME/.local/bin:$PATH"
 # Enables running 'code .' from the terminal to open VS Code
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
